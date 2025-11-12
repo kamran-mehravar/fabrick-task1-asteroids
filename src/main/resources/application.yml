@@ -1,0 +1,19 @@
+server:
+  port: 8080
+
+app:
+  nasa:
+    base-url: https://api.nasa.gov/neo/rest/v1
+    api-key: ${NASA_API_KEY:DEMO_KEY}
+  cache:
+    ttl-hours: 12  
+
+spring:
+  main:
+    web-application-type: reactive
+  jackson:
+    serialization:
+      indent_output: true   
+
+
+   
